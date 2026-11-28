@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sakshi Maurya</h1> <h3 align="center">Aspiring Machine Learning Engineer | Data Analyst | B.Tech CSE '27</h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F78C1E&center=true&vCenter=true&width=600&lines=Machine+Learning+%7C+Data+Analysis;XGBoost+%7C+Scikit-learn+%7C+Pandas;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing SVG" /> </p>
-## 💫 About Me
+💫 About Me
 
 - 🎓 B.Tech student at **Prasad Institute of Technology, Jaunpur** (AKTU) — graduating **2027**
 - 🤖 Focused on **Machine Learning, Data Analysis & Python**
